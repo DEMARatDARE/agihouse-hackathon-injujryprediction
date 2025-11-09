@@ -1,0 +1,11 @@
+{
+  "env": {
+    "claude_code_use_bedrock": "1",
+    "aws_profile": "claude",
+    "aws_bedrock_model_id": "us.anthropic.claude-sonnet-4-5-v2:0",
+    "disable_bug_command": "1",
+    "disable_error_reporting": "1",
+    "disable_telemetry": "1"
+  }
+}
+

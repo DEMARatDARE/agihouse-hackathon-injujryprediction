@@ -1,0 +1,3 @@
+{
+  "python.defaultInterpreterPath": "/opt/aws_neuronx_venv_pytorch_latest/bin/python"
+}
